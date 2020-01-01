@@ -16,7 +16,10 @@ The weapon name must match one of the twenty-nine in the list in models/attack.j
 You can further modify the weapon by including additional data in a dictionary:
 
 ```
-    new WeaponAttack("Broad sword", 2, {special:'silver', desc:'The silver sword of Al-Garith'}),
+    new WeaponAttack("Broad sword", 2, {
+      special:'silver',
+      desc:'The silver sword of Al-Garith',
+    }),
 ```
 
 This data is exactly the same as that for the generic attack.
