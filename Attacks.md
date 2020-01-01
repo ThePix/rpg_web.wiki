@@ -38,6 +38,7 @@ A lot of attacks are rather more complex, so we need to have more flexibility wh
 
 The next example is more complicated. It has no primary targets, but any number of secondary targets. Targets use their "will" to resist the effect (which automatically indicates it ignores shields and armour). the "desc" will appear when the GM selects this attack, and so can be used to remind her about the effects of the attack.
 
+```
     new Attack("Psych-ball", {
       primaryMin:0,
       primaryMax:0, 
