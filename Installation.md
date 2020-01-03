@@ -13,12 +13,12 @@ npm install express-generator -g
 npm init
 ```
 The next few steps create the framework (using pug as a templating engine), and set stuff up.
-
+```
 express --view==pug rpg
 cd rpg
 npm install
 npm audit fix
-
+```
 At this point you can copy the files from GitHub.
 
 
