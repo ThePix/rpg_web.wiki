@@ -63,6 +63,7 @@ _icon_ One of "melee", "bow", "gun", "unarmed" or "magic" (defaults to "melee").
 
 _special_ An attack can be flagged as special to have it affect creatures resistant to some attacks, one of "silver", "ice", "fire", "shock", "nether" or "mind".
 
+_comment_ Text that will appear under the name of the attack on the _Encounter_ page, and can be used to give a brief note about usage.
 
 ### Primary targets
 
