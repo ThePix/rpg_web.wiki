@@ -30,20 +30,20 @@ Occasionally you may see a character highlighted in yellow. This is an alert. go
 
 This is a full description of the buttons in the top section.
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-init.png" width="32" height="32"> The "Start" button should be clicked at the start of the encounter; it will take you to the Initiative page. Each player should roll for their initiative to determine character order (you may want to have non-player characters just use 10).
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-init.png" width="32" height="32" align="left"> The "Start" button should be clicked at the start of the encounter; it will take you to the Initiative page. Each player should roll for their initiative to determine character order (you may want to have non-player characters just use 10).
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-delay.png" width="32" height="32"> The "Delay" button allows a character to delay their actions one turn (and indeed by any number of turns by successively choosing to delay). Note that the character's turn has already started, so some effects may already have stopped.
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-delay.png" width="32" height="32" align="left"> The "Delay" button allows a character to delay their actions one turn (and indeed by any number of turns by successively choosing to delay). Note that the character's turn has already started, so some effects may already have stopped.
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-next.png" width="32" height="32"> The "Next" button ends the current character's turn, and moves to the next character, starting her turn. The game state is then saved.
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-next.png" width="32" height="32" align="left"> The "Next" button ends the current character's turn, and moves to the next character, starting her turn. The game state is then saved.
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-load.png" width="32" height="32"> The "Load" button re-loads the last saved game state - useful if the system crashes!
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-load.png" width="32" height="32" align="left"> The "Load" button re-loads the last saved game state - useful if the system crashes!
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-refresh.png" width="32" height="32"> The "Refresh" button just reloads this page. It is useful during development; probably not otherwise.
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-refresh.png" width="32" height="32" align="left"> The "Refresh" button just reloads this page. It is useful during development; probably not otherwise.
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-stock.png" width="32" height="32"> The "Add single" button allows you to add a single stock character to the encounter, chosen from a list, inserted after the current character in the turn sequence.
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-stock.png" width="32" height="32" align="left"> The "Add single" button allows you to add a single stock character to the encounter, chosen from a list, inserted after the current character in the turn sequence.
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-file.png" width="32" height="32"> The "Add set" button allows you to add a set of characters to the encounter, inserted after the current character in the turn sequence. _This is not yet properly implemented!_
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-file.png" width="32" height="32" align="left"> The "Add set" button allows you to add a set of characters to the encounter, inserted after the current character in the turn sequence. _This is not yet properly implemented!_
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-custom.png" width="32" height="32"> The "Add custom" button allows you to add a single character to the encounter, inserted after the current character in the turn sequence. The new character is added immediately, but you will be taken to a page that will allow you to edit it. _There is currently no way to modify or add attacks!_
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-custom.png" width="32" height="32" align="left"> The "Add custom" button allows you to add a single character to the encounter, inserted after the current character in the turn sequence. The new character is added immediately, but you will be taken to a page that will allow you to edit it. _There is currently no way to modify or add attacks!_
 
 
