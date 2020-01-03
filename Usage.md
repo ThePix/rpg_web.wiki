@@ -30,7 +30,7 @@ Occasionally you may see a character highlighted in yellow. This is an alert. go
 
 This is a full description of the buttons in the top section.
 
-![](https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-init.png | width=32) The "Start" button should be clicked at the start of the encounter; it will take you to the Initiative page. Each player should roll for their initiative to determine character order (you may want to have non-player characters just use 10).
+![Start button](https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-init.png | width=32) The "Start" button should be clicked at the start of the encounter; it will take you to the Initiative page. Each player should roll for their initiative to determine character order (you may want to have non-player characters just use 10).
 
 ![](https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-delay.png) The "Delay" button allows a character to delay their actions one turn (and indeed by any number of turns by successively choosing to delay). Note that the character's turn has already started, so some effects may already have stopped.
 
