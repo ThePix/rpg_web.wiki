@@ -4,12 +4,14 @@ https://nodejs.org/en/download/
 
 Open up a command prompt for the rest. You need to install Express, which gives a basic web server. After that, I am not sure; this is what I added for the debvelopment process: nodemon (for development, it reloads when files are changed), serve-favicon (for the favicon), and express-generator (to create the files):
 
+```
 npm install express --save
 npm install -g nodemon
+npm install match-all
 npm install serve-favicon
 npm install express-generator -g
 npm init
-
+```
 The next few steps create the framework (using pug as a templating engine), and set stuff up.
 
 express --view==pug rpg
