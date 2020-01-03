@@ -2,7 +2,7 @@ There are two types of attack available, a generic "Attack" and a specific "Weap
 
 # WeaponAttack
 
-At its simplest a weapon attack just needs the name of the weapon and the bonus the character has with that weapon. In thisd example, Jon has two weapon attacks, both with skill 2.
+At its simplest a weapon attack just needs the name of the weapon and the bonus the character has with that weapon. In this example, Jon has two weapon attacks, both with skill 2.
 
 ```
   new Char({name:"Jon", hits:35, pc:true, attacks:[
@@ -22,7 +22,7 @@ You can further modify the weapon by including additional data in a dictionary:
     }),
 ```
 
-This data is exactly the same as that for the generic attack (but "primaryDamage" cannot be changed).
+This data is exactly the same as that for the generic attack except: "primaryDamage" cannot be changed; use "altName" to change the attack name (as name is used to find the weapon).
 
 # Generic Attack
 
