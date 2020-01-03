@@ -7,7 +7,6 @@ Open up a command prompt for the rest. You need to install Express, which gives 
 ```
 npm install express --save
 npm install -g nodemon
-npm install match-all
 npm install serve-favicon
 npm install express-generator -g
 npm init
