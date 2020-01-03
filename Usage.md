@@ -38,9 +38,9 @@ This is a full description of the buttons in the top section.
 
 <img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-load.png" width="32" height="32"> The "Load" button re-loads the last saved game state - useful if the system crashes!
 
-![](https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-refresh.png) The "Refresh" button just reloads this page. It is useful during development; probably not otherwise.
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-refresh.png" width="32" height="32"> The "Refresh" button just reloads this page. It is useful during development; probably not otherwise.
 
-<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add.png" width="32" height="32"> The "Add single" button allows you to add a single stock character to the encounter, chosen from a list, inserted after the current character in the turn sequence.
+<img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-stock.png" width="32" height="32"> The "Add single" button allows you to add a single stock character to the encounter, chosen from a list, inserted after the current character in the turn sequence.
 
 <img src="https://raw.githubusercontent.com/ThePix/rpg_web/master/public/images/button-add-file.png" width="32" height="32"> The "Add set" button allows you to add a set of characters to the encounter, inserted after the current character in the turn sequence. _This is not yet properly implemented!_
 
