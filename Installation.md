@@ -11,6 +11,9 @@ npm install serve-favicon
 npm install express-generator -g
 npm init
 ```
+
+I also installed AVA for testing (and in `ava\lib\concordance-options.js' replaced blue with cyan, so I could read the output).
+
 The next few steps create the framework (using pug as a templating engine), and set stuff up.
 ```
 express --view==pug rpg
