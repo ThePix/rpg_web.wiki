@@ -33,3 +33,20 @@ If your character is a fighter, you are advised to get the maximum ranks in one 
 Click on a package name to see what it offers (opens in a new tab, so you will not lose your work).
 
 When you are done, click _Create_.
+
+### Attacks
+
+The attacks available to your character will be determined by the weapons and packages you choose.
+
+#### Basic Attacks
+
+Your character will have a basic attack for each weapon selected (up to the number of allowed weapons). Your character's attack skill will apply to all of them (though other bonuses and penalties might apply).
+
+#### Bonus Attacks
+
+Some packages may give extra attacks for a weapon. In this case your character will receive an extra attack for each weapon - as long as the weapon is suitable for that attack. The attack bonus will be the lowest of the character's attack bonus and the bonus from this package.
+
+#### Bonus Spell
+
+Some packages may give extra attacks not associated with a weapon (not necessarily a spell). The attack bonus will be the bonus from this package.
+
