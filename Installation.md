@@ -2,7 +2,26 @@ To get this to work, you need to first install Node.js. Instructions here:
 
 https://nodejs.org/en/download/
 
-Open up a command prompt for the rest. You need to install Express, which gives a basic web server. After that, I am not sure; this is what I added for the debvelopment process: nodemon (for development, it reloads when files are changed), serve-favicon (for the favicon), and express-generator (to create the files):
+From the home page of the repository, click "Clone or download" to get the files on your computer, unzip them if necessary.
+
+Open up a command prompt and navigate to the rpg_web folder (it should contain folders called "models", "public", "routes" as well as others).
+
+To install all the dependencies it should only be necessary to type:
+```
+npm install
+```
+
+Then to start it:
+```
+node app
+```
+To stop it, use [ctrl]-C.
+
+---
+
+To create the software, this is the procedure I used.
+
+First install Express, which gives a basic web server. After that: nodemon (for development, it reloads when files are changed), serve-favicon (for the favicon), and express-generator (to create the files):
 
 ```
 npm install express --save
@@ -21,7 +40,3 @@ cd rpg
 npm install
 npm audit fix
 ```
-At this point you can copy the files from GitHub.
-
-
-I am pretty sure there will be an easier way to do it, probably installing Node.js, then cloning the repository, and then at a command prompt typing 'npm init' and/or 'npm install'.
