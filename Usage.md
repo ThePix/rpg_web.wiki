@@ -1,4 +1,4 @@
-Once the software is installed, it can be run from a command prompt. Just type 'go' from the top directory. You will see a message saying something like this:
+Once the software is installed, it can be run from a command prompt. Just type 'node app' from the top directory. You will see a message saying something like this:
 
 ```
 Go to 192.168.1.132:8091 to access the web site
@@ -24,7 +24,7 @@ The lower left is the "Focus" section. This is the character you are currently h
 
 The lower right section is a list of characters. Player characters are in blue, non-player characters in red. To the left of each there are two buttons, the eye button makes this character the focus character. The pencil button takes you to the edit page for the character, when you can modify attributes directly (useful if something happens not covered by the software).
 
-Occasionally you may see a character highlighted in yellow. This is an alert. go to the character's edit page to read more and to cancel the alert.
+Occasionally you may see a character highlighted in yellow. This is an alert; go to the character's edit page to read more and to cancel the alert.
 
 # Encounter Page buttons
 
