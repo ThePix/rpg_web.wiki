@@ -1,55 +1,18 @@
-There are two types of attack available, a generic "Attack" and a specific "WeaponAttack". They are set up a little differently.
+The system sees three types of attacks, which are significant during character creations, but all handled the same during play.
 
-# WeaponAttack
+# Basic Weapon
 
-At its simplest a weapon attack just needs the name of the weapon and the bonus the character has with that weapon. In this example, Jon has two weapon attacks, both with skill 2.
+For each weapon the player selects (up to the meximum) a basic weapon attack will be created, the attack bonus being the character's attack skill (though this may be modified).
 
-```
-  new Char({name:"Jon", hits:35, pc:true, attacks:[
-    new WeaponAttack("Warhammer", 2),
-    new WeaponAttack("Unarmed", 2),
-  ]}),
-```
+# Bonus Weapon Attack
 
-The weapon name must match one of the twenty-nine in the list in models/attack.js.
+Some packages give bonus attacks that are associated with a weapon. If that is the case, then an attack is created for each applicable weapon.
 
-You can further modify the weapon by including additional data in a dictionary:
+# Bonus spell attack
 
-```
-    new WeaponAttack("Broad sword", 2, {
-      special:'silver',
-      desc:'The silver sword of Al-Garith',
-    }),
-```
+Some packages give bonus attacks that are not associated with a weapon. If that is the case, then a single attack is created.
 
-This data is exactly the same as that for the generic attack except: "primaryDamage" cannot be changed; use "altName" to change the attack name (as name is used to find the weapon).
 
-# Generic Attack
-
-A lot of attacks are rather more complex, so we need to have more flexibility when setting them up. Here is a fairly simple example that is flagged as being fire-based and can have any number of primary targets ("999" indicates any number).
-
-```
-    new Attack("Fireball", {
-      primaryMax:999,
-      icon:'magic',
-      special:'fire',
-    }),
-```
-
-The next example is more complicated. It has no primary targets, but any number of secondary targets. Targets use their "will" to resist the effect (which automatically indicates it ignores shields and armour). the "desc" will appear when the GM selects this attack, and so can be used to remind her about the effects of the attack.
-
-```
-    new Attack("Psych-ball", {
-      primaryMin:0,
-      primaryMax:0, 
-      secondaryMax:999, 
-      resist:"will",
-      secondaryDamage:'d6',
-      icon:'magic',
-      special:'mind'
-      desc:'Affects anyone in AoE!', 
-    }),
-```
 
 # Options
 
