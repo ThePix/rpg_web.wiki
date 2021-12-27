@@ -2,7 +2,7 @@ This is a tool for playing a role-player game (RPG). The concept is readily adap
 
 Note that this system is entirely deterministic, i.e., there is no random number generator. Randomness is created by rolling dice as normal.
 
-The software is a web server that runs on your PC; devices on your home network (i.e. Wifi) can connect to the PC to interact as the game progresses. Note, them that it is designed for games where all the players who are present with the GM, rather than, saying playing by video conference (though the later might be possible with VPM connections to your local network - but you are on your own with that)
+The software is a web server that runs on your PC; devices on your home network (i.e. Wifi) can connect to the PC. Note, then, that it is designed for games where all the players who are present with the GM, rather than, saying playing by video conference (though the later might be possible with VPM connections to your local network - but you are on your own with that).
 
 The game master (GM) (also known as the DM) runs the game, through a screen that controls the action, whilst each player views their character sheet on their own tablet. Another screen can also be set up to display status of all characters and the order of play.
 
