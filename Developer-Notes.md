@@ -19,3 +19,14 @@ cd rpg
 npm install
 npm audit fix
 ```
+
+
+### Files
+
+Express has three types of files that contain content.
+
+The files in the "routes" are used when an HTML request comes in, and between them decide how it will be handled. The master file for that is "\app.js". In the MVC model, this is the controller.
+
+The files in models each define a class. The models of the MVC model.
+
+The files in views are the PUG files that template the HTML files, the views in the MVC model.
